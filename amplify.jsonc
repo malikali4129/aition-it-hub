@@ -1,0 +1,17 @@
+{
+  // AWS Amplify Gen 3 configuration for Aition IT Hub
+  "name": "aition-it-hub",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npx @aws-amplifygen3/adapter-nextjs",
+    "output_directory": ".amplify"
+  },
+  "backend": {
+    "auth": {
+      "appName": "Aition IT Hub",
+      "emailAndPassword": {
+        "enabled": true
+      }
+    }
+  }
+}
