@@ -1,6 +1,6 @@
 {
   // AWS Amplify Gen 3 configuration for Aition IT Hub
-  "name": "aition-it-hub",
+  "name": "aition",
   "deploy": {
     "install": "npm ci",
     "build": "npx @aws-amplifygen3/adapter-nextjs",
